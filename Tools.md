@@ -234,3 +234,122 @@ A tool that allows you to view the map via [OpenStreetMap](https://www.openstree
 
 ## Availability
 Since version `1.0.10`
+
+***
+
+# MathTeX
+
+## Description
+A tool that allows you to create images of mathematical formulas, with formatting
+
+## How to use
+- Click the (?) second button at the top right of the app bar to learn about the syntax
+- Click the first button at the top right of the app bar to change the image export ratio
+- Enter your MathTeX text in the field
+- You can change the color of the text before exporting
+- Click the "Export to image" button to export your formula as an image
+
+## Screenshot
+<img width="300" alt="Simulator Screenshot - iPhone 17 Pro - 2025-09-22 at 16 29 05" src="https://github.com/user-attachments/assets/d06c8f0c-18b3-43f2-951d-6a64d71640f7" />
+
+
+## Availability
+Since version `1.19.0`
+
+***
+
+# MC server ping
+
+## Description
+A tool that allows you to check the status and obtain information about a Minecraft server
+
+## How to use
+- Enter the address of the Minecraft server you want to ping
+- Uncheck the "Java edition" box if its a Minecraft Bedrock Edition server
+- Click the "Ping server" button
+- You can now see some information about the Minecraft server you pinged, such as its icon, motd, version and more
+- You can add the server to your favorite to access it quickly via the "Add to favorite" button
+
+## Screenshot
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/dd408e84-aa52-40e7-9afb-df2cb1d934d1" />
+
+
+## Availability
+Since version `1.0.12`
+
+***
+
+# Metronome
+
+## Description
+A tool that allows you to use a metronome
+
+## How to use
+- Choose the BPM of the metronome
+- Choose the number of beats per measure of the metronome
+- Press the "Start" button to start the metronome (make sure the volume is high enough and that silent mode or “Do Not Disturb” is turned off)
+
+## Screenshot
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/f1ba4179-dd22-4ffa-b047-e56d26ec9189" />
+
+
+## Availability
+Since version `1.0.6`
+
+***
+
+# Morse code
+
+## Description
+A tool that allows you to convert the alphabet into morse code and vice versa
+
+## How to use
+- Write into one of the both field (alphabet or morse code), in morse code use 1 space between letters and 3 spaces between words
+- Press the "Alphabet to morse" button or "Morse to alphabet" to convert it
+- Use the "Play audio" button to listen to the morse code
+
+## Screenshot
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/3c2c0575-0e09-464c-9baf-9aa0635d7739" />
+
+
+## Availability
+Since version `1.0.10`
+
+***
+
+# Music analyser
+
+## Description
+A tool that allows you to find out what music is playing around you via your microphone
+
+## How to use
+- Press the "Start analyzing music" button to start
+- It will listen to up 10 seconds via your microphone
+- Then it will give you the title and artist of the music using "Shazam"
+
+## Screenshot
+<img width="300" alt="Screenshot 2025-09-22 at 16 48 35" src="https://github.com/user-attachments/assets/75c690ec-43ae-4f8d-9da2-70d126098a68" />
+
+
+## Availability
+Since version `1.17.0`
+
+***
+
+# Music search
+
+## Description
+A tool that allows you to search for music
+
+## How to use
+⚠️ As this tool uses the Deezer API to find music, Deezer must not be geo-blocked in your country or region for this tool to work
+- Use the search bar to find music
+- Click on a music to get more info about it
+- Press the play button on a music card to listen to a preview
+
+## Screenshot
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/c32856e0-250e-4981-90ed-7cbd2df5aa6c" />
+
+
+## Availability
+Since version `1.16.0`
