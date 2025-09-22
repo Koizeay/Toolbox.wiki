@@ -371,3 +371,42 @@ A tool that allows you to listen to the national anthem of many countries and te
 
 ## Availability
 Since version `1.0.8`
+
+***
+
+# Nearby transport stops
+
+## Description
+A tool that allows you to check live public transport timetables in Switzerland
+
+## How to use
+⚠️ This tool is intended for use in Switzerland
+- When you open this tool, you will first see the nearest public transportation stop
+- You can also search for other public transportation stops by name
+- Tap a public transportation stop card to see the next trains, buses, boats, subways, or funiculars to leave
+- Tap again on any of the upcoming trains, buses, boats, subways, or funiculars to see all the stops it serves and whether it is delayed
+
+## Screenshot
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/089d4d91-a8db-41ff-97b6-ee69ea60166f" />
+
+
+## Availability
+Since version `1.0.7`
+
+***
+
+# Network info
+
+## Description
+A tool that allows you to find out your public IP address and other information about your local network
+
+## How to use
+- Just open the tool to see all the info
+- Some information may not be available on iOS or depending on your network connection type (WiFi/cellular)
+
+## Screenshot
+<img width="300" alt="Simulator Screenshot - iPhone 17 Pro - 2025-09-22 at 17 17 30" src="https://github.com/user-attachments/assets/fadd3332-f209-4299-a019-28ec7f330f7c" />
+
+
+## Availability
+Since version `1.0.6`
