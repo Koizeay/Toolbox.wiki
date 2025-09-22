@@ -353,3 +353,21 @@ A tool that allows you to search for music
 
 ## Availability
 Since version `1.16.0`
+
+***
+
+# National anthems
+
+## Description
+A tool that allows you to listen to the national anthem of many countries and territories
+
+## How to use
+- Press on the country or territory for which you would like to listen to the national anthem, you can use the search bar
+- Press the first button at the top right in the app bar (crossed-out musical note) to stop the playback
+
+## Screenshot
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/c43bed37-9cbb-486c-8f7b-a8e7765706cc" />
+
+
+## Availability
+Since version `1.0.8`
