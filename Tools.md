@@ -52,3 +52,41 @@ A tool that allows you to perform operations (AND, OR, XOR) between two binary n
 
 ## Availability
 Since version `1.15.0`
+
+***
+
+# Characters copy
+
+## Description
+A tool that allows you to copy characters not found on most default keyboards
+
+## How to use
+- Scroll until you find the character you want to copy or use the search bar if you know its name
+- Click on the character you want to copy it to the clipboard
+- Paste it into another app
+
+## Screenshot
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/b7bc92fe-4ccd-474f-b333-183be13153f8" />
+
+
+## Availability
+Since version `1.18.0`
+
+***
+
+# Clock
+
+## Description
+A tool that allows you to display the time in large numbers on the screen
+
+## How to use
+- You can place your phone or tablet in landscape mode
+- Press the button at the top right (in the app bar) to change the time zone of the displayed time
+- Press the button at the bottom right to display the time in full screen
+
+## Screenshot
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/a2e2c8c0-89a9-4933-b457-014c40bee94d" />
+
+
+## Availability
+Since version `1.0.6`
