@@ -90,3 +90,41 @@ A tool that allows you to display the time in large numbers on the screen
 
 ## Availability
 Since version `1.0.6`
+
+***
+
+# Compass
+
+## Description
+A tool that allows you to display a compass pointing north
+
+## How to use
+⚠️ Your phone must be equipped with a magnetometer sensor to use this tool
+- Use your smartphone flat and rotate it to use the compass
+
+## Screenshot
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/c15c0488-1426-4451-b1fe-6c83fd71f6b0" />
+
+
+## Availability
+Since version `1.19.0`
+
+***
+
+# Counter
+
+## Description
+A tool that allows you to count by incrementing or decrementing a certain number
+
+## How to use
+- Press the small (+) button to add the increment and decrement buttons of your choice
+- Press the small button (-) to remove the increment and decrement buttons of your choice
+- Press one of the orange buttons to increase or decrease the counter (e.g., press "+1" to add 1 to the counter)
+- Press the reset button at the top right of the app bar to reset the counter
+
+## Screenshot
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/732b8ada-4b5e-442f-b5e5-50aaa0df0968" />
+
+
+## Availability
+Since version `1.0.13`
