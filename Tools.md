@@ -157,7 +157,7 @@ Since version `1.0.7`
 
 ***
 
-# 
+# Flip a coin
 
 ## Description
 A tool that allows you to flip a coin (heads or tails)
@@ -172,3 +172,65 @@ A tool that allows you to flip a coin (heads or tails)
 
 ## Availability
 Since version `1.0.6`
+
+***
+
+# Game of life
+
+## Description
+A tool that allows you to play the Conway's Game of Life
+
+## How to use
+To learn how to play Conway's Game of Life, [click here](https://en.wikipedia.org/wiki/Conway%27s_Game_of_Life) to visit the Wikipedia page
+- Tap a cell to make it alive or dead
+- Change the simulation speed via the "Waiting" slider
+- Change the grid size by clicking the top right button in the app bar
+
+## Screenshot
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/8081af9f-b3ad-45a5-8364-8463c8b59657" />
+
+
+## Availability
+Since version `1.0.11`
+
+***
+
+# HTTP request
+
+## Description
+A tool that allows you to perform custom HTTP(S) requests
+
+## How to use
+- Select the HTTP method you want to use (select "..." to choose a custom method)
+- Enter the URL to which you want to send the HTTP request
+- Enter all the headers you want to include in "key: value" format, one header per line
+- Enter the body of the HTTP request
+- Check the "Allow bad certificated" box if you want to ignore SSL/TLS certificate errors
+- Press "Send request" to send your custom HTTP request
+- Once sent, you can view the raw content of the response or press the "HTML" button at the top right of the app bar to render the page
+
+## Screenshot
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/48c4c8d4-e5e6-454e-a9a7-dffae1a50791" />
+
+
+## Availability
+Since version `1.0.10`
+
+***
+
+# Map (OSM)
+
+## Description
+A tool that allows you to view the map via [OpenStreetMap](https://www.openstreetmap.org/)
+
+## How to use
+- Tap to move around
+- Pinch to zoom
+- Click the button at the top right of the app bar to place the map at your current location
+
+## Screenshot
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/11c9eeb7-c914-4e86-9054-fb4a81d2c31d" />
+
+
+## Availability
+Since version `1.0.10`
