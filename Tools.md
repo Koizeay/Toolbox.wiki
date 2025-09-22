@@ -128,3 +128,47 @@ A tool that allows you to count by incrementing or decrementing a certain number
 
 ## Availability
 Since version `1.0.13`
+
+***
+
+# File encryption
+
+## Description
+A tool that allows you to encrypt and decrypt files with a password
+
+## How to use
+
+To encrypt a file
+- Press the "Pick a file" button and choose the file you want to encrypt
+- Type the encryption password of your choice
+- Press the "Encrypt" button to encrypt the file and save it to the location of your choice
+
+To decrypt a file
+- Press the "Pick a file" button and choose the .aes file you want to decrypt
+- Type the encryption password you have chosen to encrypt it.
+- Press the "Decrypt" button to decrypt the file and save it to the location of your choice
+
+## Screenshot
+<img width="300" alt="Screenshot 2025-09-22 at 15 22 43" src="https://github.com/user-attachments/assets/504c0ab5-5a69-4c54-9629-0bb57e1ca68a" />
+
+
+## Availability
+Since version `1.0.7`
+
+***
+
+# 
+
+## Description
+A tool that allows you to flip a coin (heads or tails)
+
+## How to use
+- Click on the displayed coin to flip it
+- You can change the currency used by clicking on the button at the top right of the app bar
+
+## Screenshot
+<img width="300" alt="Simulator Screenshot - iPhone 17 Pro - 2025-09-22 at 15 25 39" src="https://github.com/user-attachments/assets/752ce940-4768-4c12-8aaa-a4dc15b14a81" />
+
+
+## Availability
+Since version `1.0.6`
