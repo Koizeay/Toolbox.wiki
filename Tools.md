@@ -410,3 +410,60 @@ A tool that allows you to find out your public IP address and other information 
 
 ## Availability
 Since version `1.0.6`
+
+***
+
+# NSLookup
+
+## Description
+A tool that allows you to query the DNS to find out the IP address of a domain name
+
+## How to use
+- Enter a domain name in the text field
+- Press the "Lookup" button to locate the IP address of the domain you entered
+
+## Screenshot
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/9f88deab-580e-4dc5-842b-130ae1c2b57d" />
+
+
+## Availability
+Since version `1.0.6`
+
+***
+
+# Password generator
+
+## Description
+A tool that allows you to generate random passwords
+
+## How to use
+- Choose the length of the password
+- Choose the number of digits (0-9) that the password will contain
+- Choose the number of special characters that the password will contain
+
+## Screenshot
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/fa5136bb-6894-4948-8d2c-6f3edfca65e2" />
+
+
+## Availability
+Since version `1.21.0`
+
+***
+
+# Pastebin
+
+## Description
+A tool that allows you to share plain text content, such as code snippets, log files, or any other text-based content, by creating a unique, shareable URL using the [JTU.ME](https://jtu.me/) service
+
+## How to use
+- Paste the text of your choice into text field
+- If you accept the ToS of JTU.ME, press the "Send" button to upload your text
+- You can now share the short link or QR code instead of sharing the entire text, and you can also view statistics related to your link (if you keep the password when you create the link)
+
+## Screenshot
+<img width="300" alt="Simulator Screenshot - iPhone 17 Pro - 2025-09-22 at 19 15 00" src="https://github.com/user-attachments/assets/012b6575-8b85-4d78-8a99-fd350fb22e0e" />
+
+
+
+## Availability
+Since version `1.20.0`
