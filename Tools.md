@@ -613,3 +613,76 @@ A tool that allows you to randomly choose between different options using a whee
 
 ## Availability
 Since version `1.0.6`
+
+***
+
+# Sound meter
+
+## Description
+A tool that allows you to measure sound in decibels
+
+## How to use
+- When you open the tool, it listens to your microphone to detect sounds around you
+
+## Screenshot
+<img width="300" alt="Screenshot 2025-09-23 at 10 33 49" src="https://github.com/user-attachments/assets/243e83cb-c34d-4097-a5f4-da5525e45a48" />
+
+
+## Availability
+Since version `1.0.6`
+
+***
+
+# Speedometer
+
+## Description
+A tool that allows you to find out your speed in km/h or mph using your device's GPS
+
+## How to use
+- When you open this tool, it uses your GPS to determine your speed
+- You can change the speed units (between km/h and mph) using the button located at the top right in the app bar
+- You can also see the distance traveled and reset it by clicking on it
+
+## Screenshot
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/5a06b30a-b13b-4020-97fe-19e86ca39350" />
+
+## Availability
+Since version `1.0.11`
+
+***
+
+# SSH client
+
+## Description
+A tool that allows you to access servers terminal using SSH
+
+## How to use
+- Fill in all the required fields to connect to the server you want to connect to
+- To use a private key (instead of a password) tap the key icon at the top right
+- Press the "Connect" button to connect to the server
+
+## Screenshot
+<img width="300" alt="Screenshot 2025-09-23 at 10 57 29" src="https://github.com/user-attachments/assets/f956e078-bc1c-4660-b909-2c4e8546bbd6" />
+
+## Availability
+Since version `1.0.6`
+
+***
+
+# Stopwatch
+
+## Description
+A tool that allows you to use a stopwatch
+
+## How to use
+- Press the "Start" button to start de stopwatch
+- Press the "Stop" button to stop de stopwatch
+- Press the "Reset" button to reset de stopwatch
+- Press the "Lap" button to mark a lap
+
+
+## Screenshot
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/07527d46-f11a-403d-805e-46928bfcad8c" />
+
+## Availability
+Since version `1.0.6`
