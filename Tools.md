@@ -464,6 +464,152 @@ A tool that allows you to share plain text content, such as code snippets, log f
 <img width="300" alt="Simulator Screenshot - iPhone 17 Pro - 2025-09-22 at 19 15 00" src="https://github.com/user-attachments/assets/012b6575-8b85-4d78-8a99-fd350fb22e0e" />
 
 
+## Availability
+Since version `1.20.0`
+
+***
+
+# Percentage calculator
+
+## Description
+A tool that allows you to easily perform percentage calculations
+
+## How to use
+- This tool is divided into 3 calculation categories, each category has its own fields and "Calculate" button
+- Enter the necessary values in 1 of the 3 categories depending on the type of calculation you want to perform
+- Press the "Calculate" button below the fields you filled
+
+## Screenshot
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/22c3a928-b304-4860-bf17-5c6bf3ebbc12" />
+
+## Availability
+Since version `1.21.0`
+
+***
+
+# Ping
+
+## Description
+A tool that allows you to perform ICMP ping requests to servers
+
+## How to use
+- Enter the domain name or IP address of the server in the text field
+- Press the "Ping" button
+- You can now see ping responses
+
+## Screenshot
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/3a9a10b0-7390-4149-81e9-b6eb07e7a4fa" />
+
+## Availability
+Since version `1.0.6`
+
+***
+
+# QR creator
+
+## Description
+A tool that allows you to create a QR code from text or a URL
+
+## How to use
+- Enter the your text or URL in the field
+- Select the error correction level for the QR code
+- Press the "Create" button to create it
+- You can now save or share the QR code containing your text or URL
+
+## Screenshot
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/a9bceb39-31aa-4aee-800d-19f42235dee9" />
 
 ## Availability
 Since version `1.20.0`
+
+***
+
+# QR reader
+
+## Description
+A tool that allows you to scan QR codes with your camera
+
+## How to use
+- Point the scanning area at the QR code you want to scan
+- This will display the content of the scanned QR code
+- You can also turn the flashlight on/off with the button at the bottom left
+- If you need to scan a QR code from an image saved on your phone, tap the button at the top right to select a photo from your gallery
+
+## Screenshot
+<img width="300" alt="Screenshot 2025-09-23 at 10 14 57" src="https://github.com/user-attachments/assets/7b019725-8680-4441-9483-c1140042beac" />
+
+
+## Availability
+Since version `1.0.6`
+
+***
+
+# Random color
+
+## Description
+A tool that allows you to generate random colors
+
+## How to use
+- Tap the color to generate another color
+- Tap the hexadecimal color code to copy it
+- Tap the decimal color code to copy it
+
+## Screenshot
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/c3fe799b-e234-496b-9bba-3f7347801a91" />
+
+
+## Availability
+Since version `1.0.6`
+
+***
+
+# Random number
+
+## Description
+A tool that allows you to generate random numbers
+
+## How to use
+- Tap the displayed number to generate another one
+- You can change the minimum and maximum values of the number to be generated using the fields
+
+## Screenshot
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/0b8ca23d-3d27-4079-a7e3-fad4dbaf2f7a" />
+
+## Availability
+Since version `1.0.6`
+
+***
+
+# Roman numeral
+
+## Description
+A tool that allows you to convert numbers into Roman numerals and vice versa
+
+## How to use
+- Enter the number you want to convert into roman numerals
+- Tap the roman numerals to copy them
+- To convert roman numerals to numbers, press the button at the top right to change modes
+
+## Screenshot
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/0df4edf7-dc67-4f14-8327-676e66d54224" />
+
+## Availability
+Since version `1.19.0`
+
+***
+
+# Roulette
+
+## Description
+A tool that allows you to randomly choose between different options using a wheel
+
+## How to use
+- Press the "Add" button to add options
+- Press the "Remove" button to remove options
+- Press the wheel to make it roll
+
+## Screenshot
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/fbc12a0e-1d9f-40d0-8632-e4a45fe4434e" />
+
+## Availability
+Since version `1.0.6`
