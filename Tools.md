@@ -287,7 +287,7 @@ A tool that allows you to use a metronome
 ## How to use
 - Choose the BPM of the metronome
 - Choose the number of beats per measure of the metronome
-- Press the "Start" button to start the metronome (make sure the volume is high enough and that silent mode or “Do Not Disturb” is turned off)
+- Press the "Start" button to start the metronome (make sure the volume is high enough and that silent mode or "Do Not Disturb" is turned off)
 
 ## Screenshot
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/f1ba4179-dd22-4ffa-b047-e56d26ec9189" />
@@ -686,3 +686,93 @@ A tool that allows you to use a stopwatch
 
 ## Availability
 Since version `1.0.6`
+
+***
+
+# Text counter
+
+## Description
+A tool that allows you to obtain information about a text, such as the number of characters, words, lines, etc
+
+## How to use
+- Type or paste text into the field
+- You can now see some information about your text, such as the number of characters, words, lines, etc
+
+## Screenshot
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/951938ca-ec17-4b36-b8bc-563cd014c669" />
+
+## Availability
+Since version `1.18.0`
+
+***
+
+# Text differences
+
+## Description
+A tool that allows you to compare two different texts and see what has been changed
+
+## How to use
+- Type the original text in the first field
+- Type de modified text in the second field
+- You can now see what has been changed between the two texts
+
+## Screenshot
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/e54bd119-c558-41fb-b0ad-a17055522b8f" />
+
+## Availability
+Since version `1.18.0`
+
+***
+
+# Text to speech
+
+## Description
+A tool that allows you to use speech synthesis to listen to text
+
+## How to use
+- Type the text you want to listen to in the field
+- Select the language that the text-to-speech voice will use (if the language you want is not available, it may be because it is not installed on your phone)
+- You can also change the pitch and the speed of the voice
+- Click on the "Play" button to listen to your text being read aloud (make sure the volume is high enough and that silent mode or "Do Not Disturb" is turned off)
+
+## Screenshot
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/c063984a-cb26-4145-8fae-d912384bca0a" />
+
+## Availability
+Since version `1.0.6`
+
+***
+
+# Timer
+
+## Description
+A tool that allows you to set a timer
+
+## How to use
+- Select the timer duration
+- Click on the "Start" button (make sure the volume is high enough and that silent mode or "Do Not Disturb" is turned off)
+- Do not turn off your phone or switch app while the timer is running
+
+## Screenshot
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/c37bd139-8efc-4cd6-b905-1f042a147253" />
+
+## Availability
+Since version `1.0.6`
+
+***
+
+# Timestamp converter
+
+## Description
+A tool that allows you to convert a date/time (UTC or local) into a timestamp and vice versa
+
+## How to use
+- Enter a Unix timestamp in the text field or tap the displayed date and time to choose a different date and time
+- Then, if you have changed the Unix timestamp, tap the arrow to the right of the field to see the corresponding date and time
+- You can also tap the "clock" icon at the top right of the application bar to set the timestamp and display the current date and time
+
+## Screenshot
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/63f5c27a-b18a-4c27-b488-a4dbee5c665f" />
+
+## Availability
+Since version `1.0.12`
